@@ -1,0 +1,48 @@
+{
+  "format": 2,
+  "id": "my-theme",
+  "label": "BreakNthemes",
+  "colours": {
+    "bg": "#0b0d11",
+    "bar": "#12151b",
+    "raise": "#1a1e26",
+    "raise-hi": "#222833",
+    "btn": "#232a35",
+    "btn-hi": "#2e3746",
+    "line": "#242a34",
+    "line-hi": "#343c49",
+    "text": "#e8eaee",
+    "title": "#ed4a4a",
+    "dim": "#8d96a5",
+    "faint": "#646d7a",
+    "accent": "#7aa2f7",
+    "accent-hi": "#a9c1ff",
+    "accent-line": "#34456a",
+    "accent-soft": "rgba(122,162,247,.13)",
+    "good": "#9ece6a",
+    "bad": "#f7768e",
+    "tip": "#0b0d11"
+  },
+  "font": "IBM Plex Sans",
+  "size": 11,
+  "corners": 5,
+  "controlCorners": 6,
+  "border": 0,
+  "rowHeight": 20,
+  "titleHeight": 32,
+  "titleBar": "flat",
+  "rows": "fill",
+  "look": {
+    "opacity": 0.9000000000000001,
+    "blur": 1
+  },
+  "names": "class",
+  "titleFont": "IBM Plex Sans",
+  "titleSpacing": 0.18,
+  "titleScale": 1.15,
+  "nameEdge": false,
+  "effects": {
+    "icons": "hidden"
+  },
+  "barStrength": 0.25
+}
