@@ -1,0 +1,12 @@
+{
+  "id": "skavok.my-theme-theme",
+  "name": "BreakNthemes",
+  "version": "1.0.0",
+  "author": "skavok",
+  "api": 2,
+  "summary": "A theme from the AxiDPS theme editor",
+  "windows": [],
+  "themes": [
+    "themes/my-theme.json"
+  ]
+}
